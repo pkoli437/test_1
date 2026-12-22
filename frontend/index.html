@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OLEDE Healthcare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>OLEDE</strong>
+    <nav><a href="#doctors">Doctors</a> <a href="#book">Book a visit</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Book a doctor’s visit</h1>
+      <p>Choose a doctor, pick a date and send your booking.</p>
+      <a class="button" href="#book">Book a visit</a>
+    </section>
+    <section id="doctors">
+      <h2>Our doctors</h2>
+      <ul id="doctorList"><li>Loading doctors…</li></ul>
+    </section>
+    <section id="book">
+      <h2>Book a visit</h2>
+      <form id="bookForm">
+        <label>Your name <input name="name" required></label>
+        <label>Phone number <input name="phone" type="tel" required></label>
+        <label>Doctor <select name="doctorId" id="doctorSelect" required></select></label>
+        <label>Date <input name="date" type="date" required></label>
+        <button class="button">Book visit</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+  <footer>OLEDE Healthcare. Demo site with sample data.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
